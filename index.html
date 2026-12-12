@@ -3,12 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tamagotchi Pareja</title>
+  <title>Nector Ruminot · Apps para Android</title>
+  <meta name="description" content="Apps para Android: Tamagotchi Pareja y Vozario.">
+  <style>
+    :root { --bg:#3d2a64; --card:#4b3677; --text:#fff4e0; --accent:#6fe0b0; --muted:#d9cdee; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5;
+    }
+    header { text-align: center; padding: 56px 16px 24px; }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; color: var(--muted); }
+    main {
+      max-width: 880px; margin: 0 auto; padding: 16px;
+      display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    .card { background: var(--card); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
+    .card h2 { margin: 0 0 8px; font-size: 1.4rem; }
+    .card p { margin: 0 0 16px; color: var(--muted); flex: 1; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    a { color: var(--accent); }
+    .btn {
+      display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none;
+      background: var(--accent); color: #23183d; font-weight: 600;
+    }
+    .soon { display: inline-block; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--muted); color: var(--muted); }
+    footer { text-align: center; padding: 32px 16px 48px; color: var(--muted); font-size: .9rem; }
+  </style>
 </head>
-<body style="font-family:sans-serif;text-align:center;padding:40px 16px;background:#3d2a64;color:#fff4e0">
-  <h1>Tamagotchi Pareja 💗</h1>
-  <p>Un juego pixel art para dos: cada uno cuida al otro.</p>
-  <p><a style="color:#6fe0b0" href="https://play.google.com/store/apps/details?id=com.pareja.tamagochi">Descargar en Google Play</a></p>
-  <p><a style="color:#6fe0b0" href="https://sites.google.com/view/tamagotchi-pareja/inicio">Política de privacidad</a></p>
+<body>
+  <header>
+    <h1>Mis apps para Android</h1>
+    <p>Pequeñas apps hechas con cariño.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Tamagotchi Pareja 💗</h2>
+      <p>Un juego pixel art para dos: cada uno cuida al otro.</p>
+      <div class="links">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pareja.tamagochi">Descargar en Google Play</a>
+        <a href="https://sites.google.com/view/tamagotchi-pareja/inicio">Política de privacidad</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Vozario 🎙️</h2>
+      <p>Graba tu voz, escúchala con reducción de ruido, transcríbela sin conexión a internet y expórtala.</p>
+      <div class="links">
+        <span class="soon">Próximamente en Google Play</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nector Ruminot</p>
+  </footer>
 </body>
 </html>
